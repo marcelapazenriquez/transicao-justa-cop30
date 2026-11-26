@@ -1,0 +1,17 @@
+# arquivo grande do Atlas (~38 MB): baixar, ver dados/README.md
+dados/brutos/hs92_country_product_year_2.csv
+
+# LaTeX
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.synctex.gz
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

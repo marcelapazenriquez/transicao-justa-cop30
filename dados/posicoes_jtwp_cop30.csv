@@ -1,0 +1,35 @@
+iso3,pais,mecanismo,cbam,saida_fosseis,anexo_I
+SAU,Arábia Saudita,a favor,contra,resiste,0
+AUS,Austrália,contra,,a favor,1
+BFA,Burkina Faso,a favor,,,0
+CAN,Canadá,contra,,,1
+QAT,Catar,cético,contra,resiste,0
+CHL,Chile,a favor,,a favor,0
+CHN,China,a favor,contra,,0
+COL,Colômbia,a favor,,a favor,0
+CUB,Cuba,,contra,,0
+EGY,Egito,a favor,,,0
+ARE,Emirados Árabes Unidos,a favor,,,0
+ETH,Etiópia,a favor,,,0
+FJI,Fiji,a favor,contra,a favor,0
+PHL,Filipinas,a favor,,,0
+GHA,Gana,a favor,,,0
+MHL,Ilhas Marshall,a favor,,a favor,0
+IDN,Indonésia,a favor,,a favor,0
+IRN,Irã,a favor,,,0
+JPN,Japão,contra,,,1
+KWT,Kuwait,a favor,,,0
+NGA,Nigéria,a favor,contra,,0
+NOR,Noruega,contra,,,1
+NZL,Nova Zelândia,,,a favor,1
+OMN,Omã,,contra,,0
+PAN,Panamá,a favor,,,0
+GBR,Reino Unido,contra,defende,a favor,1
+RUS,Rússia,,contra,resiste,1
+CHE,Suíça,contra,,,1
+TZA,Tanzânia,a favor,contra,,0
+TUR,Turquia,,,resiste,1
+UGA,Uganda,,,resiste,0
+VEN,Venezuela,,contra,resiste,0
+ZAF,África do Sul,a favor,contra,,0
+IND,Índia,a favor,contra,,0

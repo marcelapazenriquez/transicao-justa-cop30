@@ -1,0 +1,238 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\IfFileExists{portuges.ldf}{\usepackage[brazilian]{babel}}{}
+\usepackage{booktabs}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\definecolor{vermelho}{HTML}{D1495B}
+\definecolor{azul}{HTML}{2D6FB7}
+\definecolor{cinza}{HTML}{B4B4B4}
+\newcommand{\lbl}{\fontsize{5}{6}\selectfont}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\title{Quem paga a transição?}
+\subtitle{Estrutura produtiva e posições sobre transição justa na COP30}
+\author{Marcela Paz da Silva Enriquez}
+\institute{Economia da Energia -- Mestrado em Economia, UFF}
+\date{Novembro de 2026}
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+\begin{frame}{O que saiu de Belém}
+\begin{itemize}
+\item A COP30 criou um mecanismo de transição justa, mas sem financiamento novo.
+\item Pela primeira vez, uma decisão da COP citou medidas comerciais unilaterais, como o CBAM.
+\item A saída dos combustíveis fósseis ficou em opções no texto do JTWP.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Pergunta e hipótese}
+\textbf{Pergunta:} as posições dos países sobre o mecanismo de transição justa, o CBAM e a saída dos fósseis refletem sua estrutura produtiva?
+
+\bigskip
+\textbf{Hipótese:} mecanismo e CBAM seguem a complexidade econômica e a divisão Norte-Sul; a resistência à saída dos fósseis segue a dependência das exportações de combustíveis.
+\end{frame}
+
+\begin{frame}{Teorias}
+\begin{itemize}
+\item \textbf{Renda e maldição dos recursos:} a renda petrolífera financia o Estado nos países produtores; diversificar é difícil (Pinto Junior et al., 2016; Dahl, 2015).
+\item \textbf{Bem público e incidência:} mitigação gera incentivo ao carona; o custo do CBAM recai sobre quem exporta produtos padronizados (Dahl, 2015).
+\item \textbf{Estruturalismo e complexidade:} centro e periferia; o ICE mede o conhecimento produtivo de cada país (Bielschowsky, 2000; Hidalgo e Hausmann, 2009).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Posicionamentos na sala}
+\begin{itemize}
+\item \textbf{Norte} (UE, Reino Unido, Japão, Suíça, Noruega, Canadá, Austrália): contra um novo mecanismo; a favor da saída dos fósseis; finanças em outras agendas.
+\item \textbf{Petro-Estados} (Arábia Saudita, Catar, Rússia, Venezuela): resistem à saída dos fósseis e atacam o CBAM.
+\item \textbf{Sul} (G77 e China, Grupo Africano, LDCs, AOSIS, AILAC): pedem o mecanismo e financiamento. África do Sul: há dinheiro para medidas unilaterais, mas não para a transição justa.
+\end{itemize}
+
+\vfill
+{\scriptsize Fonte: anotações de observação participante nas sessões do JTWP, COP30, 11--14/11/2025.}
+\end{frame}
+
+\begin{frame}{De Bonn a Belém: o que entrou no texto}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Tema & Bonn (jun/2025) & Belém (nov/2025) \\
+\midrule
+Responsabilidades diferenciadas & só no preâmbulo & mensagem própria \\
+Acesso à energia & dentro de outro item & central \\
+Combustíveis de transição & ausente & reconhecidos \\
+Minerais críticos & ausente & incluídos \\
+Medidas unilaterais (CBAM) & espaço reservado & opção de rejeição \\
+Saída dos fósseis & opção & segue como opção \\
+\bottomrule
+\end{tabular}
+
+\vfill
+{\scriptsize Fonte: notas informais do JTWP, UNFCCC, 25/6/2025 e 14/11/2025.}
+\end{frame}
+
+\begin{frame}{Método}
+\begin{enumerate}
+\item Codificar as falas de cerca de 35 delegações: mecanismo, CBAM e saída dos fósseis.
+\item Cruzar com o ICE e o peso dos combustíveis nas exportações (Atlas of Economic Complexity, 2024) e com o Anexo I.
+\item Comparar os grupos com testes não paramétricos.
+\end{enumerate}
+\end{frame}
+
+\begin{frame}[fragile]{Contrários ao mecanismo: mais complexos e do Norte}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=\textwidth, height=0.74\textheight,
+  xmin=-2.5, xmax=2, ymin=0, ymax=10.3, clip=false,
+  xlabel={Índice de Complexidade Econômica, 2024 (mais complexo $\rightarrow$)},
+  ylabel={Combustíveis, \% das exportações (escala raiz)},
+  xlabel style={font=\tiny, text=black!70}, ylabel style={font=\tiny, text=black!70}, tick label style={font=\tiny, text=black!60},
+  major tick length=0pt,
+  ytick={1.000,2.236,3.162,5.000,7.071,8.660,10.000},
+  yticklabels={1,5,10,25,50,75,100},
+  xtick={-2,-1.5,...,2},
+  axis lines=left, axis line style={black!25},
+  ymajorgrids, grid style={black!7},
+  legend style={font=\lbl, text=black!70, at={(0.5,1.02)}, anchor=south, draw=none, fill=none, legend columns=5, /tikz/every even column/.append style={column sep=8pt}},
+  legend cell align=left,
+  scatter/classes={
+    cN={mark=*, mark size=2.5pt, draw=white, line width=0.4pt, fill=vermelho},
+    cA={mark=square*, mark size=2.3pt, draw=white, line width=0.4pt, fill=vermelho},
+    fN={mark=*, mark size=2.5pt, draw=white, line width=0.4pt, fill=azul},
+    fA={mark=square*, mark size=2.3pt, draw=white, line width=0.4pt, fill=azul},
+    sN={mark=*, mark size=2.5pt, draw=white, line width=0.4pt, fill=cinza},
+    sA={mark=square*, mark size=2.3pt, draw=white, line width=0.4pt, fill=cinza}},
+]
+% faixas das medianas
+\fill[black!4] (axis cs:0.228,0) rectangle (axis cs:0.778,10.3);
+\draw[azul, densely dashed, line width=0.5pt] (axis cs:0.228,0) -- (axis cs:0.228,10.3);
+\draw[vermelho, densely dashed, line width=0.5pt] (axis cs:0.778,0) -- (axis cs:0.778,10.3);
+\node[font=\lbl, anchor=north east, text=azul, align=right] at (axis cs:0.21,10.3) {mediana\\a favor: 0,23};
+\node[font=\lbl, anchor=north west, text=vermelho, align=left] at (axis cs:0.80,10.3) {mediana\\contra: 0,78};
+\addlegendimage{only marks, mark=*, mark size=2.4pt, fill=vermelho, draw=white}\addlegendentry{contra ou cético}
+\addlegendimage{only marks, mark=*, mark size=2.4pt, fill=azul, draw=white}\addlegendentry{a favor}
+\addlegendimage{only marks, mark=*, mark size=2.4pt, fill=cinza, draw=white}\addlegendentry{sem posição registrada}
+\addlegendimage{only marks, mark=square*, mark size=2.3pt, fill=black!60, draw=white}\addlegendentry{Anexo I}
+\addlegendimage{only marks, mark=*, mark size=2.4pt, fill=black!60, draw=white}\addlegendentry{fora do Anexo I}
+\addplot[scatter, only marks, scatter src=explicit symbolic, forget plot] table[meta=label] {
+  x y label
+      1.729 1.201 cA
+      1.584 1.063 cA
+      1.271 1.209 fN
+      1.246 2.654 cA
+      0.778 4.970 cA
+      0.739 1.340 fN
+      0.726 7.771 cA
+      0.705 3.927 fN
+      0.697 2.519 sA
+      0.538 8.045 fN
+      0.523 1.247 sA
+      0.384 7.467 fN
+      0.378 2.707 fN
+      0.361 2.470 fN
+      0.314 8.427 fN
+      0.243 7.688 sA
+      0.233 6.591 fN
+      0.223 4.526 fN
+      0.131 5.649 cA
+      0.083 6.310 cN
+      0.071 3.342 fN
+      -0.045 1.009 fN
+      -0.071 3.154 fN
+      -0.524 1.475 sN
+      -0.546 8.590 sN
+      -0.708 0.783 fN
+      -0.923 1.988 fN
+      -1.048 0.834 sN
+      -1.091 1.755 fN
+      -1.139 5.105 fN
+      -1.601 9.215 sN
+      -2.281 9.295 fN
+};
+\node[font=\lbl, anchor=south, inner sep=2pt, text=black!70] at (axis cs:1.729,1.201) {Japão};
+\node[font=\lbl, anchor=north, inner sep=2pt, text=black!70] at (axis cs:1.584,1.063) {Suíça};
+\node[font=\lbl, anchor=north, inner sep=2pt, text=black!70] at (axis cs:1.271,1.209) {China};
+\node[font=\lbl, anchor=south, inner sep=2pt, text=black!70] at (axis cs:1.246,2.654) {Reino Unido};
+\node[font=\lbl, anchor=west, inner sep=2pt, text=black!70] at (axis cs:0.778,4.970) {Canadá};
+\node[font=\lbl, anchor=north, inner sep=2pt, text=black!70] at (axis cs:0.739,1.340) {Filipinas};
+\node[font=\lbl, anchor=west, inner sep=2pt, text=black!70] at (axis cs:0.726,7.771) {Noruega};
+\node[font=\lbl, anchor=west, inner sep=2pt, text=black!70] at (axis cs:0.705,3.927) {Índia};
+\node[font=\lbl, anchor=west, inner sep=2pt, text=black!70] at (axis cs:0.697,2.519) {Turquia};
+\node[font=\lbl, anchor=south west, inner sep=2pt, text=black!70] at (axis cs:0.538,8.045) {Arábia Saudita};
+\node[font=\lbl, anchor=east, inner sep=2pt, text=black!70] at (axis cs:0.523,1.247) {Nova Zelândia};
+\node[font=\lbl, anchor=north west, inner sep=2pt, text=black!70] at (axis cs:0.384,7.467) {Emirados Árabes Unidos};
+\node[font=\lbl, anchor=south, inner sep=2pt, text=black!70] at (axis cs:0.378,2.707) {África do Sul};
+\node[font=\lbl, anchor=north west, inner sep=2pt, text=black!70] at (axis cs:0.361,2.470) {Panamá};
+\node[font=\lbl, anchor=south, inner sep=2pt, text=black!70] at (axis cs:0.314,8.427) {Kuwait};
+\node[font=\lbl, anchor=east, inner sep=2pt, text=black!70] at (axis cs:0.243,7.688) {Rússia};
+\node[font=\lbl, anchor=south, inner sep=2pt, text=black!70] at (axis cs:0.233,6.591) {Colômbia};
+\node[font=\lbl, anchor=east, inner sep=2pt, text=black!70] at (axis cs:0.223,4.526) {Indonésia};
+\node[font=\lbl, anchor=east, inner sep=2pt, text=black!70] at (axis cs:0.131,5.649) {Austrália};
+\node[font=\lbl, anchor=east, inner sep=2pt, text=black!70] at (axis cs:0.083,6.310) {Catar};
+\node[font=\lbl, anchor=south, inner sep=2pt, text=black!70] at (axis cs:0.071,3.342) {Egito};
+\node[font=\lbl, anchor=north, inner sep=2pt, text=black!70] at (axis cs:-0.045,1.009) {Chile};
+\node[font=\lbl, anchor=east, inner sep=2pt, text=black!70] at (axis cs:-0.071,3.154) {Irã};
+\node[font=\lbl, anchor=south, inner sep=2pt, text=black!70] at (axis cs:-0.524,1.475) {Uganda};
+\node[font=\lbl, anchor=west, inner sep=2pt, text=black!70] at (axis cs:-0.546,8.590) {Omã};
+\node[font=\lbl, anchor=north, inner sep=2pt, text=black!70] at (axis cs:-0.708,0.783) {Burkina Faso};
+\node[font=\lbl, anchor=south, inner sep=2pt, text=black!70] at (axis cs:-0.923,1.988) {Tanzânia};
+\node[font=\lbl, anchor=north, inner sep=2pt, text=black!70] at (axis cs:-1.048,0.834) {Cuba};
+\node[font=\lbl, anchor=south east, inner sep=2pt, text=black!70] at (axis cs:-1.091,1.755) {Etiópia};
+\node[font=\lbl, anchor=west, inner sep=2pt, text=black!70] at (axis cs:-1.139,5.105) {Gana};
+\node[font=\lbl, anchor=west, inner sep=2pt, text=black!70] at (axis cs:-1.601,9.215) {Venezuela};
+\node[font=\lbl, anchor=west, inner sep=2pt, text=black!70] at (axis cs:-2.281,9.295) {Nigéria};
+% anotações
+\node[font=\lbl\itshape, text=black!55, align=left, anchor=west] at (axis cs:-2.4,7.6) {muito dependentes de fósseis,\\e ainda assim a favor};
+\node[font=\lbl\itshape, text=black!55, align=right, anchor=east] at (axis cs:1.95,5.6) {todos os contrários\\com ICE são do Anexo I};
+\end{axis}
+\end{tikzpicture}
+
+\vspace{0.1em}
+{\raggedright\fontsize{4.5}{5.5}\selectfont\color{black!60} Fonte: Atlas of Economic Complexity (atlas.hks.harvard.edu): eci\_hs92 e capítulo HS 27 sobre o total exportado, 2024. Posições: anotações do JTWP, COP30, 11--14/11/2025. O Catar (cético) está fora do Anexo I.\par}
+\end{frame}
+
+\begin{frame}{Resultados preliminares}
+\begin{itemize}
+\item \textbf{Mecanismo:} todos os contrários são do Anexo I; ICE mediano de 0,78 contra 0,23 dos favoráveis.
+\item \textbf{Saída dos fósseis:} quem resistiu tem 49,5\% das exportações em combustíveis (mediana); quem defendeu, 9,7\%.
+\item \textbf{CBAM:} opositores têm ICE mediano de 0,08.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Implicações para a economia da energia}
+\begin{itemize}
+\item \textbf{CBAM:} o custo recai sobre exportadores de baixa complexidade.
+\item \textbf{Minerais críticos:} risco de extrativismo verde; o alumínio do Pará está no CBAM.
+\item \textbf{Combustíveis de transição:} dependência de trajetória e ativos encalhados.
+\item A UE financia sua transição justa interna, mas resiste a um mecanismo multilateral com recursos (Yergin, 2020).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Próximos passos}
+\begin{itemize}
+\item Controlar por renda per capita.
+\item Medir a exposição ao CBAM pelas exportações para a UE.
+\end{itemize}
+
+\bigskip
+\textbf{Pergunta para a turma:} a complexidade explica as posições ou só reproduz a divisão Norte-Sul?
+\end{frame}
+
+\begin{frame}{Referências}
+\footnotesize
+BIELSCHOWSKY, R. (Org.). \textit{Cinquenta anos de pensamento na CEPAL}. Rio de Janeiro: Record, 2000.\par\smallskip
+DAHL, C. A. \textit{International Energy Markets}. 2. ed. Tulsa: PennWell, 2015.\par\smallskip
+HIDALGO, C. A.; HAUSMANN, R. The building blocks of economic complexity. \textit{PNAS}, v.~106, n.~26, 2009.\par\smallskip
+PINTO JUNIOR, H. Q. (Org.) et al. \textit{Economia da Energia}. Rio de Janeiro: Elsevier, 2016.\par\smallskip
+UNFCCC. \textit{Informal notes on the UAE just transition work programme}. Versões de 25/6/2025 e 14/11/2025.\par\smallskip
+YERGIN, D. \textit{The New Map}. Nova York: Penguin Press, 2020.
+\end{frame}
+
+\end{document}

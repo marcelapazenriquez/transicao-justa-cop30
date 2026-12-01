@@ -118,8 +118,6 @@ E uma ironia que o Yergin registra: a União Europeia financia a sua própria tr
 
 Os próximos passos do artigo são três. Controlar por renda per capita, para tentar separar complexidade de divisão Norte-Sul. Medir a exposição ao CBAM pelas exportações para a União Europeia, não pelo total. E acompanhar Bonn e a COP32, para ver se o mecanismo vai ter recursos ou só diálogos.
 
-E deixo uma pergunta para vocês: a transição justa ainda cabe num acordo por consenso, ou o futuro são clubes de países?
-
 ## Slide 14 – Referências (10 s)
 
 Essas são as referências principais, quase todas da bibliografia da disciplina. Obrigada!

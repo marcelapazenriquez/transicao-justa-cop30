@@ -18,12 +18,16 @@ As posições dos países sobre o mecanismo de transição justa, o CBAM e a sa�
 
 Com cerca de 30 países, os resultados são exploratórios e descritivos.
 
+## Desdobramentos na COP31 (Antalya, nov/2026)
+
+O programa de trabalho foi estendido por três anos, mas o mecanismo de transição justa foi adiado: suas funções serão discutidas em Bonn (jun/2027), para adoção na COP32, na Etiópia. A disputa central repetiu a de Belém (mecanismo como espaço de diálogo, defendido por UE, Noruega e Reino Unido, ou com recursos para implementar, defendido pelo G77 e China), e a decisão de capa caiu por não mencionar os combustíveis fósseis. Fonte: [Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya).
+
 ## Estrutura do repositório
 
 | Pasta | Conteúdo |
 | --- | --- |
 | `proposta/` | Proposta de artigo (LaTeX e PDF) |
-| `apresentacao/` | Apresentação em Beamer (LaTeX e PDF) e roteiro de fala |
+| `apresentacao/` | Apresentação em Beamer (LaTeX e PDF), atualizada com a COP31, e roteiro de fala |
 | `dados/` | Codificação das posições, dados do Atlas e amostra processada (ver `dados/README.md`) |
 | `codigo/` | Scripts em Python que montam a amostra e rodam os testes |
 

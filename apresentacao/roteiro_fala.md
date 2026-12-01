@@ -1,4 +1,4 @@
-# Roteiro de fala (cerca de 10 minutos)
+# Roteiro de fala (cerca de 12 minutos)
 
 ## Slide 1 – Título (20 s)
 
@@ -84,7 +84,25 @@ E no CBAM, os opositores têm complexidade baixa, com ICE mediano de 0,08.
 
 Com cerca de 30 países, tudo isso é descritivo, não é inferência forte.
 
-## Slide 10 – Implicações para a economia da energia (1 min)
+## Slide 10 – Um ano depois: a COP31 em Antalya (1 min)
+
+E o que aconteceu um ano depois? Na COP31, em Antalya, na Turquia, o mecanismo que tinha sido criado em Belém deveria sair do papel. Não saiu. O programa de trabalho foi estendido por três anos, mas o mecanismo virou um "processo em fases": as funções dele vão ser discutidas em Bonn, em junho de 2027, para serem adotadas na COP32, na Etiópia.
+
+O ponto de travamento foi exatamente o que eu vi em Belém: o mecanismo serve só para trocar conhecimento ou também para mobilizar dinheiro? União Europeia, Noruega e Reino Unido queriam diálogos e relatórios. O G77 e a China queriam um órgão com poder para implementar e com recursos.
+
+Além disso, as menções à saída dos fósseis e ao comércio caíram da decisão, e o comércio nem entrou na agenda. Os minerais críticos, por outro lado, apareceram pela primeira vez numa decisão da COP. E a COP terminou sem decisão de capa: o chamado Pacto de Antalya foi rejeitado porque não mencionava os fósseis.
+
+## Slide 11 – Antalya confirma as duas clivagens (1 min 30 s)
+
+Isso conversa diretamente com o meu argumento. Antalya confirmou as duas clivagens.
+
+No mecanismo, a divisão continua Norte-Sul, e é sobre dinheiro. O Norte aceita o mecanismo como espaço de diálogo, não como canal de recursos. Antes da COP31, o comissário europeu Wopke Hoekstra chegou a dizer que qualquer conversa sobre dinheiro novo estava morta.
+
+Já nos fósseis, a coalizão cruza o Norte-Sul. Ficaram contra o pacto a União Europeia, o Reino Unido e a Noruega, mas também Panamá, Ilhas Marshall e Vanuatu. Do outro lado, a Rússia se opôs a qualquer menção aos fósseis. Quem separa os lados não é o Anexo I, é a dependência fóssil, exatamente como os dados de Belém sugeriam.
+
+E aqui está o gancho para os acordos climáticos. O regime de Paris decide por consenso. Quando dinheiro e fósseis travam o texto, a ação migra para fora: para coalizões voluntárias, como os cerca de 80 países que aderiram à meta de 35% de eletrificação até 2035, e para medidas unilaterais, como o CBAM. É o que o Nordhaus chamou de clubes climáticos. A transição justa virou o lugar onde se decide se a transição vai ser multilateral e financiada, ou fragmentada em clubes.
+
+## Slide 12 – Implicações para a economia da energia (1 min)
 
 Por que isso importa para a nossa disciplina?
 
@@ -96,12 +114,12 @@ Terceiro, os combustíveis de transição. Infraestrutura de gás tem vida longa
 
 E uma ironia que o Yergin registra: a União Europeia financia a sua própria transição justa nas regiões de carvão, mas resiste a um mecanismo multilateral com recursos.
 
-## Slide 11 – Próximos passos (40 s)
+## Slide 13 – Próximos passos (40 s)
 
-Os próximos passos do artigo são dois. Controlar por renda per capita, para tentar separar complexidade de divisão Norte-Sul. E medir a exposição ao CBAM pelas exportações para a União Europeia, não pelo total.
+Os próximos passos do artigo são três. Controlar por renda per capita, para tentar separar complexidade de divisão Norte-Sul. Medir a exposição ao CBAM pelas exportações para a União Europeia, não pelo total. E acompanhar Bonn e a COP32, para ver se o mecanismo vai ter recursos ou só diálogos.
 
-E deixo uma pergunta para vocês: a complexidade econômica explica as posições, ou ela só reproduz a divisão Norte-Sul com outro nome?
+E deixo uma pergunta para vocês: a transição justa ainda cabe num acordo por consenso, ou o futuro são clubes de países?
 
-## Slide 12 – Referências (10 s)
+## Slide 14 – Referências (10 s)
 
 Essas são as referências principais, quase todas da bibliografia da disciplina. Obrigada!

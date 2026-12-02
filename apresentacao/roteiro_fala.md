@@ -12,7 +12,7 @@ O primeiro: a COP criou um mecanismo de transição justa. Era uma demanda antig
 
 O segundo: pela primeira vez, uma decisão da COP mencionou medidas comerciais unilaterais. Na prática, isso quer dizer o CBAM, o ajuste de carbono na fronteira da União Europeia.
 
-O terceiro: a linguagem sobre deixar os combustíveis fósseis ficou em aberto, como opção no texto.
+O terceiro: a linguagem sobre deixar os combustíveis fósseis ficou fora da decisão final.
 
 Ou seja, as duas grandes brigas que eu vi na sala, o mecanismo e o CBAM, entraram no resultado final.
 
@@ -46,11 +46,11 @@ O terceiro é a grande coalizão do Sul: G77 e China, Grupo Africano, países me
 
 Um detalhe interessante: o G77 junta o segundo e o terceiro grupo na defesa do mecanismo, mas racha quando o tema é sair dos fósseis.
 
-## Slide 6 – De Bonn a Belém (1 min)
+## Slide 6 – Do rascunho à decisão (1 min)
 
-Também tratei o próprio texto como dado. Comparei a versão de junho, de Bonn, com a de novembro, de Belém.
+Também tratei o próprio texto como dado. Comparei as notas informais, que são o rascunho da negociação, com as decisões que de fato foram adotadas em Belém e em Antalya.
 
-O que entrou no texto foi a linguagem do Sul e dos produtores de fósseis: responsabilidades comuns porém diferenciadas, acesso à energia, combustíveis de transição, minerais críticos e a opção de rejeitar medidas unilaterais. Já a saída dos fósseis, que era a bandeira do Norte, continuou como opção.
+No rascunho de Belém entrou muita linguagem do Sul e dos produtores: responsabilidades diferenciadas, acesso à energia, combustíveis de transição, minerais críticos e a opção de rejeitar o CBAM. Mas, na decisão final, só as responsabilidades diferenciadas e o acesso à energia sobreviveram. Fósseis e CBAM nunca entraram numa decisão do JTWP, nem em Belém nem em Antalya. Os minerais críticos só aparecem na decisão de Antalya, ligados às cadeias de valor.
 
 ## Slide 7 – Método (45 s)
 

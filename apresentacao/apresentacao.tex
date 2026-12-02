@@ -4,6 +4,8 @@
 \usepackage{lmodern}
 \IfFileExists{portuges.ldf}{\usepackage[brazilian]{babel}}{}
 \usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \usepackage{url}
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.17}
@@ -30,7 +32,7 @@
 \begin{itemize}
 \item A COP30 criou um mecanismo de transição justa, mas sem financiamento novo.
 \item Pela primeira vez, uma decisão da COP citou medidas comerciais unilaterais, como o CBAM.
-\item A saída dos combustíveis fósseis ficou em opções no texto do JTWP.
+\item A saída dos combustíveis fósseis ficou fora da decisão final do JTWP.
 \end{itemize}
 \end{frame}
 
@@ -60,22 +62,29 @@
 {\scriptsize Fonte: anotações de observação participante nas sessões do JTWP, COP30, 11--14/11/2025.}
 \end{frame}
 
-\begin{frame}{De Bonn a Belém: o que entrou no texto}
-\begin{tabular}{@{}lll@{}}
+\begin{frame}{Do rascunho à decisão: o que sobreviveu no texto}
+\scriptsize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}L{0.2\textwidth}L{0.16\textwidth}L{0.17\textwidth}L{0.17\textwidth}L{0.18\textwidth}@{}}
 \toprule
-Tema & Bonn (jun/2025) & Belém (nov/2025) \\
+ & \multicolumn{2}{c}{\textbf{Notas informais (rascunho)}} & \multicolumn{2}{c}{\textbf{Decisões adotadas}} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Tema & Bonn (jun/2025) & Belém (14/11/2025) & COP30 (CMA.7) & COP31 (CMA.8) \\
 \midrule
-Responsabilidades diferenciadas & só no preâmbulo & mensagem própria \\
-Acesso à energia & dentro de outro item & central \\
-Combustíveis de transição & ausente & reconhecidos \\
-Minerais críticos & ausente & incluídos \\
-Medidas unilaterais (CBAM) & espaço reservado & opção de rejeição \\
-Saída dos fósseis & opção & segue como opção \\
+Responsabilidades diferenciadas & só no preâmbulo & mensagem própria & guia a TJ (12b) & na indústria (7b) \\
+Acesso à energia & dentro de outro item & central & central (12n--p) & ausente \\
+Combustíveis de transição & ausente & reconhecidos & ausente & ausente \\
+Minerais críticos & ausente & riscos nas cadeias & ausente & cadeias de valor (7n) \\
+Medidas unilaterais (CBAM) & espaço reservado & opção de rejeição & ausente & ausente \\
+Saída dos fósseis & opção & opção & ausente & ausente \\
 \bottomrule
 \end{tabular}
 
+\vspace{0.6em}
+\small Do que o Sul colocou no rascunho, só as responsabilidades diferenciadas e o acesso à energia chegaram à decisão de Belém. Fósseis e CBAM nunca entraram numa decisão do JTWP.
+
 \vfill
-{\scriptsize Fonte: notas informais do JTWP, UNFCCC, 25/6/2025 e 14/11/2025.}
+{\tiny Fontes: notas informais do JTWP (UNFCCC, 25/6/2025 e 14/11/2025); decisão FCCC/PA/CMA/2025/L.14 (\url{https://unfccc.int/sites/default/files/resource/cma2025_L14_adv.pdf}); decisão -/CMA.8, versão avançada não editada (\url{https://unfccc.int/sites/default/files/resource/UAEJTWP_DT_SB65_final.pdf}). Números entre parênteses: parágrafos das decisões.\par}
 \end{frame}
 
 \begin{frame}{Método}
